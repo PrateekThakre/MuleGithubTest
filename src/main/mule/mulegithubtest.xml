@@ -9,6 +9,6 @@
 				<fixed-frequency frequency="10" timeUnit="SECONDS"/>
 			</scheduling-strategy>
 		</scheduler>
-		<logger level="INFO" doc:name="Logger" doc:id="053955ac-6500-4821-9424-ed29e2666246" message="This the first log to check Mule - Github"/>
+		<logger level="INFO" doc:name="Logger" doc:id="053955ac-6500-4821-9424-ed29e2666246" message="This the first log to check Mule - Github for sandbox"/>
 	</flow>
 </mule>
